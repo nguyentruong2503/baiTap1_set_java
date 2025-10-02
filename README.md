@@ -1,0 +1,1 @@
+Demo set trong Java: Danh sách nhân viên dùng set để lưu. Overrride lại hàm hashCode() và equals() để check trùng id khi thêm mới
